@@ -1,7 +1,4 @@
-'''
-WIP
-'''
-
+#O(n) space and time complexity
 import sys
 
 for _ in range (int(sys.stdin.readline())):
@@ -10,7 +7,7 @@ for _ in range (int(sys.stdin.readline())):
     if n%2==0:
         if ("00" in word) or ("11" in word):
             print("YES")
-        else:
+        else: #a fully alternating string will never empty
             print("NO")
-    else:
+    else: #the operation removes a pair of clouds, thus odd numbered arrays can never empty
         print("NO")
