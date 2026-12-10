@@ -1,2 +1,16 @@
 # problem-solving
-An archive of Codeforces problems I've solved and key insights behind them, I also intend to add certain other "templates" and other resources for the same as well.
+Contains an archive of Codeforces problems I've solved along with key insights behind them (Index added below).
+
+I also intend to add certain other templates and tricks for competitive programming problems.
+
+| Problem | Rating | Tags |
+| ------- | ------ | ---- |
+| 2259A-Moo Language School | 800 | math, bitwise |
+| 2259B-Minus Two | 800 | math |
+| 2289A-A problem from Dolgoderevensko | N/A | math, bitwise |
+| 2292A-Picnic for Two | N/A | number-theory, implementation |
+| 2292B-Grapefruit Juice | N/A | greedy, prefix-sum |
+| 2292C-Finding Shapes in the Clouds | N/A | strings |
+| 2294A-Domino String | N/A | strings, observation |
+| 2294B-Koshary II | N/A | math |
+| 2294C-Double Slit Experiment | N/A | prefix-sum, brute-force |
