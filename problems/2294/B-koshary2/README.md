@@ -2,5 +2,5 @@
 
 Link: https://codeforces.com/problemset/problem/2294/B
 Rating: [not yet released]
-Tags: 
-Status: Unsolved
+Tags: math
+Status: Solved
