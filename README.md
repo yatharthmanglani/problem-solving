@@ -7,6 +7,8 @@ I also intend to add certain other templates and tricks for competitive programm
 | ------- | ------ | ---- |
 | 2259A-Moo Language School | 800 | math, bitwise |
 | 2259B-Minus Two | 800 | math |
+| 2259C-101 | 1000 | implementation |
+| 2259D-MEX Multiset | 1200 | greedy, MEX |
 | 2289A-A problem from Dolgoderevensko | N/A | math, bitwise |
 | 2292A-Picnic for Two | N/A | number-theory, implementation |
 | 2292B-Grapefruit Juice | N/A | greedy, prefix-sum |
