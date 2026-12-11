@@ -16,3 +16,7 @@ I also intend to add certain other templates and tricks for competitive programm
 | 2294A-Domino String | N/A | strings, observation |
 | 2294B-Koshary II | N/A | math |
 | 2294C-Double Slit Experiment | N/A | prefix-sum, brute-force |
+| 2295A-Keys and Lockers | N/A | observation |
+| 2295B-Banana Boxes | N/A | observation |
+| 2295C-Tedious Problems | N/A | greedy |
+| 2295D-Big Jumps | N/A | hashing, brute-force |

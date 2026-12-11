@@ -3,12 +3,6 @@
 INDEX:
 a) turning off the righmost bit
 b) finding exponent of 2 in any number
-
----------------------------------------
-CF questions utilizing bitwise tricks:
-E) 1527A, 2289A
-M)
-H)
 ---------------------------------------
 '''
 
