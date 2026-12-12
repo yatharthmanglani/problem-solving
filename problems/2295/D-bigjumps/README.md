@@ -4,6 +4,6 @@ Link: https://codeforces.com/problemset/problem/2295/D
 
 Rating: [not yet released]
 
-Tags: hashing, brute-force
+Tags: hashing, brute-force, observation
 
 Status: Solved (TLE)

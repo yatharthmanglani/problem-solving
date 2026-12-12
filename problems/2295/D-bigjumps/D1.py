@@ -1,6 +1,11 @@
 '''
 This solution is O(2^n) time complexity and O(n) space complexity 
 **it would give TLE error**
+
+We start at (0, 0) and at every step i (0 <= i < n):
+    a) We mark the current point in 'done'
+    b) Jump 2^i in the direction of  word[i] 
+    c) Count any point we've gone over in that jump that already exists in done (excluding endpoints)
 '''
  
 import sys
@@ -11,11 +16,11 @@ for _ in range(int(sys.stdin.readline())):
  
     x=0
     y=0
-    done = {}
+    done = {} 
     ans=0 
     
     for i in range(n):
-        done[(x, y)] = 1
+        done[(x, y)] = 1 
         change = 1<<i
         c = word[i]
 
