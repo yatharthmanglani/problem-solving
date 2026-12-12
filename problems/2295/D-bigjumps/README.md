@@ -6,4 +6,4 @@ Rating: [not yet released]
 
 Tags: hashing, brute-force, observation
 
-Status: Solved (TLE)
+Status: Solved
