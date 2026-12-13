@@ -3,20 +3,21 @@ Contains an archive of Codeforces problems I've solved along with key insights b
 
 I also intend to add certain other templates and tricks for competitive programming problems.
 
+
 | Problem Code | Problem Name | Rating | Tags |
-| ------- | ------ | ------ | ---- |
-| 2259A | Moo Language School | 800 | math, bitwise |
-| 2259B | Minus Two | 800 | math |
-| 2259C | 101 | 1000 | implementation |
-| 2259D | MEX Multiset | 1200 | greedy, MEX |
-| 2289A | A problem from Dolgoderevensko | N/A | math, bitwise |
-| 2292A | Picnic for Two | N/A | number-theory, implementation |
-| 2292B | Grapefruit Juice | N/A | greedy, prefix-sum |
-| 2292C | Finding Shapes in the Clouds | N/A | strings |
-| 2294A | Domino String | N/A | strings, observation |
-| 2294B | Koshary II | N/A | math |
-| 2294C | Double Slit Experiment | N/A | prefix-sum, brute-force |
-| 2295A | Keys and Lockers | N/A | observation |
-| 2295B | Banana Boxes | N/A | observation |
-| 2295C | Tedious Problems | N/A | greedy |
-| 2295D | Big Jumps | N/A | hashing, brute-force |
+| :--- | :--- | :--- | :--- |
+| [2259A](./problems/2259/A-moolanguageschool/) | [Moo Language School](https://codeforces.com/problemset/problem/2259/A) | 800 | math, bitwise |
+| [2259B](./problems/2259/B-minustwo/) | [Minus Two](https://codeforces.com/problemset/problem/2259/B) | 800 | math |
+| [2259C](./problems/2259/C-101/) | [101](https://codeforces.com/problemset/problem/2259/C) | 1000 | implementation |
+| [2259D](./problems/2259/D-mexmultiset/) | [MEX Multiset](https://codeforces.com/problemset/problem/2259/D) | 1200 | greedy, MEX |
+| [2289A](./problems/2289/A-aproblemfromdolgoderevensko/) | [A problem from Dolgoderevensko](https://codeforces.com/problemset/problem/2289/A) | N/A | math, bitwise |
+| [2292A](./problems/2292/A-picnicfortwo/) | [Picnic for Two](https://codeforces.com/problemset/problem/2292/A) | N/A | number-theory, implementation |
+| [2292B](./problems/2292/B-grapefruitjuice/) | [Grapefruit Juice](https://codeforces.com/problemset/problem/2292/B) | N/A | greedy, prefix-sum |
+| [2292C](./problems/2292/C-findingshapesintheclouds/) | [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | N/A | strings |
+| [2294A](./problems/2294/A-dominostring/) | [Domino String](https://codeforces.com/problemset/problem/2294/A) | N/A | strings, observation |
+| [2294B](./problems/2294/B-koshary2/) | [Koshary II](https://codeforces.com/problemset/problem/2294/B) | N/A | math |
+| [2294C](./problems/2294/C-doubleslitexperiment/) | [Double Slit Experiment](https://codeforces.com/problemset/problem/2294/C) | N/A | prefix-sum, brute-force |
+| [2295A](./problems/2295/A-keysandlockers/) | [Keys and Lockers](https://codeforces.com/problemset/problem/2295/A) | N/A | observation |
+| [2295B](./problems/2295/B-bananaboxes/) | [Banana Boxes](https://codeforces.com/problemset/problem/2295/B) | N/A | observation |
+| [2295C](./problems/2295/C-tediousproblem/) | [Tedious Problems](https://codeforces.com/problemset/problem/2295/C) | N/A | greedy |
+| [2295D](./problems/2295/D-bigjumps/) | [Big Jumps](https://codeforces.com/problemset/problem/2295/D) | N/A | hashing, brute-force |
