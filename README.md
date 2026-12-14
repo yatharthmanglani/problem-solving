@@ -11,6 +11,7 @@ I also intend to add certain other templates and tricks for competitive programm
 | [2259C](./problems/2259/C-101/) | [101](https://codeforces.com/problemset/problem/2259/C) | 1000 | implementation |
 | [2259D](./problems/2259/D-MEXmultiset/) | [MEX Multiset](https://codeforces.com/problemset/problem/2259/D) | 1200 | greedy, MEX |
 | [2288A](./problems/2288/A-youmukonpakuandtheduel/) | [Youmu Konpaku and the Duel](https://codeforces.com/problemset/problem/2288/A) | N/A | math, min-max |
+| [2288(B1)](./problems/2288/B1-yukariyakumoandtheboundarystones(easyversion)/) | [Yukari Yakumo and the Boundary Stones (Easy Version)](https://codeforces.com/problemset/problem/2288/B1) | N/A | greedy |
 | [2289A](./problems/2289/A-problemfromdolgoderevenskoye/) | [Problem from Dolgoderevenskoye](https://codeforces.com/problemset/problem/2289/A) | N/A | math, bitwise |
 | [2292A](./problems/2292/A-picnicfortwo/) | [Picnic for Two](https://codeforces.com/problemset/problem/2292/A) | N/A | number-theory, implementation |
 | [2292B](./problems/2292/B-grapefruitjuice/) | [Grapefruit Juice](https://codeforces.com/problemset/problem/2292/B) | N/A | greedy, prefix-sum |
