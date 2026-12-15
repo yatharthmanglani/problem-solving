@@ -17,8 +17,8 @@ I also intend to add certain other templates and tricks for competitive programm
 | [2292A](./problems/2292/A-picnicfortwo/) | [Picnic for Two](https://codeforces.com/problemset/problem/2292/A) | N/A | number-theory, implementation |
 | [2292B](./problems/2292/B-grapefruitjuice/) | [Grapefruit Juice](https://codeforces.com/problemset/problem/2292/B) | N/A | greedy, prefix-sum |
 | [2292C](./problems/2292/C-findingshapesintheclouds/) | [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | N/A | strings |
-| [2292C](./problems/2293/A-stickykey/) | [Sticky Key](https://codeforces.com/problemset/problem/2293/A) | N/A | observation, strings |
-| [2292C](./problems/2293/B-divisibilityandXOR/) | [Divisibility and XOR](https://codeforces.com/problemset/problem/2293/B) | N/A | bitwise-masks, PnC |
+| [2293A](./problems/2293/A-stickykey/) | [Sticky Key](https://codeforces.com/problemset/problem/2293/A) | N/A | observation, strings |
+| [2293B](./problems/2293/B-divisibilityandXOR/) | [Divisibility and XOR](https://codeforces.com/problemset/problem/2293/B) | N/A | bitwise-masks, PnC |
 | [2294A](./problems/2294/A-dominostring/) | [Domino String](https://codeforces.com/problemset/problem/2294/A) | N/A | strings, observation |
 | [2294B](./problems/2294/B-koshary2/) | [Koshary II](https://codeforces.com/problemset/problem/2294/B) | N/A | math |
 | [2294C](./problems/2294/C-doubleslitexperiment/) | [Double Slit Experiment](https://codeforces.com/problemset/problem/2294/C) | N/A | prefix-sum, brute-force |
