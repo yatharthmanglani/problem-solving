@@ -4,6 +4,6 @@ Link: https://codeforces.com/problemset/problem/2293/C
 
 Rating: [not yet released]
 
-Tags: 
+Tags: 2 pointers, sliding window
 
-Status: Unsolved
+Status: Solved
